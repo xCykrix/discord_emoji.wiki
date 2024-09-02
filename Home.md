@@ -1,4 +1,4 @@
-# Amethyst Discord Emoji - discord_emoji - xCykrix
+# discord_emoji (discord-emoji)
 
 ## Table of Contents
 
@@ -6,11 +6,11 @@
 
 ## Installation
 
-NPM Module: `https://www.npmjs.com/package/discord-emoji`
+Node.js NPM Registry: `https://www.npmjs.com/package/discord-emoji` `npm install discord-emoji`
 
-Module Path: `https://raw.githubusercontent.com/amethyst-studio/discord_emoji/main/mod.ts`
+Deno HTTP Path: `https://raw.githubusercontent.com/amethyst-studio/discord_emoji/main/mod.ts`
 
-Versioned Path: `https://raw.githubusercontent.com/amethyst-studio/discord_emoji/COMMIT_HASH/mod.ts`
+Deno Registry Path: `https://deno.land/x/discord_emoji/mod.ts`
 
 #### Deno
 
@@ -36,6 +36,3 @@ assertEquals(dismoji.objects.watch, '⌚');
 assertEquals(dismoji.symbols.eight_pointed_black_star, '✴️');
 assertEquals(dismoji.flags.flag_us, '🇺🇸');
 ```
-
-
-
