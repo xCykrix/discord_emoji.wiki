@@ -6,9 +6,9 @@
 
 ## Installation
 
-Node.js NPM Registry: `https://www.npmjs.com/package/discord-emoji` `npm install discord-emoji`
+Node.js Registry: `https://www.npmjs.com/package/discord-emoji` `npm install discord-emoji`
 
-Deno HTTP Path: `https://raw.githubusercontent.com/amethyst-studio/discord_emoji/main/mod.ts`
+Deno HTTP Path: `https://raw.githubusercontent.com/xCykrix/discord_emoji/main/mod.ts`
 
 Deno Registry Path: `https://deno.land/x/discord_emoji/mod.ts`
 
