@@ -10,12 +10,12 @@ Node.js Registry: `https://www.npmjs.com/package/discord-emoji` `npm install dis
 
 Deno HTTP Path: `https://raw.githubusercontent.com/xCykrix/discord_emoji/main/mod.ts`
 
-Deno Registry Path: `https://deno.land/x/discord_emoji/mod.ts`
+Deno Registry Path: `jsr:@amethyst/discord-emoji`
 
 #### Deno
 
 ```ts
-import * as dismoji from 'https://deno.land/x/discord_emoji/mod.ts';
+import * as dismoji from 'jsr:@amethyst/discord-emoji';
 ```
 
 #### Node
